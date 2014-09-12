@@ -8,11 +8,11 @@ Check the [issue tracker](https://github.com/Dysoch/DyTech/issues) to see if you
 **Is it intended behavior? / Are you doing it right?**  
 Make sure you're encountering a bug and not just an intended aspect of the mod. If a part isn't working, make sure you have enough electrical power. Check the [version history](Version-History) to see if what you're experiencing was added as a feature. As always, check the forum thread.
 
-**Is it actually a Dytech problem?**  
-See if the problem occurs if you uninstall DyTech, and also see if it occurs when DyTech is the *only* mod installed. The most common cause of bug reports is running out of memory, so make sure that's not the case by turning low graphics mode on. 
+**Is it actually a Dytech Module problem?**  
+See if the problem occurs if you uninstall the DyTech Module, and also see if it occurs when the DyTech Module is the *only* mod installed (DyTech-Core excluded for obvious reasons). The most common cause of lag is running out of memory, so make sure that's not the case by turning low graphics mode on. 
 
 **Are you up-to-date?**  
-Only the latest version of DyTech and the latest version of Factorio are supported. Make sure both are completely up-to-date before filing a report.
+Only the latest version of the DyTech Module (and DyTech-Core aswell) and the latest version of Factorio are supported. Make sure both are completely up-to-date before filing a report.
 
 ### Filing a report
 
