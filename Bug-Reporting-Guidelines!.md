@@ -24,3 +24,5 @@ Bug reports and feature requests should be filed on the [issue tracker](https://
 * **One issue per report.** If you have multiple issues, submit multiple reports. Don't lump everything together; it becomes difficult to track disparate issues that way.
 
 If you don't have enough information to file a bug report, you may ask questions on the forum thread. **Do not send me private messages about bugs unless you believe the bug is an exploitable security issue.**
+
+Now that you have read this, you can submit the bug report [here](https://github.com/Dysoch/DyTech/issues/new)
