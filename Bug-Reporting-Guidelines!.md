@@ -22,6 +22,7 @@ Bug reports and feature requests should be filed on the [issue tracker](https://
 * **List other mods.** You should list all the other mods you have installed.
 * **System specifications.** Include your hardware specifications (CPU, GPU, RAM) and your operating system. 
 * **One issue per report.** If you have multiple issues, submit multiple reports. Don't lump everything together; it becomes difficult to track disparate issues that way.
+* **Follow the latest guidelines** They are described [here](http://www.factorioforums.com/forum/viewtopic.php?f=43&t=6456&start=40#p98679)
 
 If you don't have enough information to file a bug report, you may ask questions on the forum thread. **Do not send me private messages about bugs unless you believe the bug is an exploitable security issue.**
 
